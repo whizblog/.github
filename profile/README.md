@@ -2,6 +2,8 @@
 
 **Write in Whiz. Build whatever comes next.**
 
+[Explore the live starter gallery](https://whizblog.github.io/)
+
 Open-source starters and practical examples for using [whiz.pub](https://whiz.pub) as a headless content backend. Write in the browser, publish from the CLI, integrate through REST, or work with an AI agent over MCP.
 
 | Starter | Build something | Stack | Learn the integration |
@@ -11,7 +13,7 @@ Open-source starters and practical examples for using [whiz.pub](https://whiz.pu
 | [Workshop](https://github.com/whizblog/workshop) | A guided codelab | Next.js | Courses, prerequisites, local progress |
 | [Incident Room](https://github.com/whizblog/incident-room) | A branching learning scenario | Next.js | Markdown scenes, metadata relationships, decision paths |
 
-Every starter runs with original fixture content before you connect an account. Each has its own source, MIT licence, content model, seed command, and CI checks. Use **Use this template** in a repository to make it yours. Hosted live demos are not provisioned yet.
+Every starter runs with original fixture content before you connect an account. Each has its own source, MIT licence, content model, seed command, and CI checks. Use **Use this template** in a repository to make it yours. Live fixture demos are available in the gallery, with links to the source and reusable GitHub templates.
 
 ## How Whiz fits
 
