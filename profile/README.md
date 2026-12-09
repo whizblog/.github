@@ -6,32 +6,32 @@
 
 Open-source starters for using [whiz.pub](https://whiz.pub) as a headless content backend. Write Markdown and structured metadata in Whiz; choose how your frontend brings them to life.
 
-| Starter | Build something | Stack | Content & interaction |
+| Starter | Interface | Stack | Features |
 | --- | --- | --- | --- |
-| [Notebook](https://github.com/whizblog/notebook) | Editorial journal | Astro | Build-time API reads, Tags & archives, RSS & sitemap |
-| [Devlog](https://github.com/whizblog/devlog) | Technical publication | Astro | Series metadata, Code articles, Ordered navigation |
-| [Workshop](https://github.com/whizblog/workshop) | Learning workspace | Next.js | Course & lesson models, Prerequisites, Local progress |
-| [Incident Room](https://github.com/whizblog/incident-room) | Incident console | Next.js | Metadata relationships, Branching choices, Decision history |
-| [Release Notes](https://github.com/whizblog/release-notes) | Product timeline | Astro | Release metadata, Typed change filters, Expandable notes |
-| [Letters](https://github.com/whizblog/letters) | Postal correspondence | Astro | Issue-based archive, Letterbox navigation, Stationery reader |
-| [Folio](https://github.com/whizblog/folio) | Graphic studio | Astro | Project metadata, Discipline filters, Visual case studies |
-| [Supper Club](https://github.com/whizblog/supper-club) | Neighborhood bistro | Astro | Menu categories, Prices & dietary fields, Dish detail pages |
-| [Fieldguide](https://github.com/whizblog/fieldguide) | Illustrated field guide | Astro | Searchable collection, Related entries, Illustrated reference |
-| [Gather](https://github.com/whizblog/gather) | Festival poster | Astro | Timed sessions, Track filters, Speaker pages |
-| [Switchboard](https://github.com/whizblog/switchboard) | Link directory | Astro | Curated destinations, Browser-local saved list, Collection filters |
-| [Decision Desk](https://github.com/whizblog/decision-desk) | Decision matrix | Astro | Weighted criteria, Transparent ranking, Comparison matrix |
-| [Roadmap](https://github.com/whizblog/roadmap) | Planning board | Astro | Status-driven columns, Feature dialogs, Theme filters |
-| [Lexicon](https://github.com/whizblog/lexicon) | Typographic dictionary | Astro | Alphabetical index, Expandable definitions, Related terms |
-| [Mise](https://github.com/whizblog/mise) | Recipe binder | Astro | Structured ingredients, Serving-size scaling, Cooking view |
-| [Bookshelf](https://github.com/whizblog/bookshelf) | Reading shelf | Astro | Selectable book spines, Reading-status filters, Review reader |
-| [Almanac](https://github.com/whizblog/almanac) | Calendar planner | Astro | Month-grid calendar, Date-only event model, Day selection |
-| [Soundroom](https://github.com/whizblog/soundroom) | Audio listening desk | Astro | Original playable audio, Track selection, Markdown liner notes |
-| [Waypoint](https://github.com/whizblog/waypoint) | Route map | Astro | Schematic route map, Linked stop selection, Cumulative walk totals |
-| [Deck](https://github.com/whizblog/deck) | Presentation stage | Astro | Typed slide layouts, Keyboard navigation, Speaker notes |
-| [Tally](https://github.com/whizblog/tally) | Impact report | Astro | Period selector, Accessible SVG charts, Structured metrics |
-| [Helpdesk](https://github.com/whizblog/helpdesk) | Support center | Astro | Guided issue finder, Searchable articles, Related reading |
-| [Pitch](https://github.com/whizblog/pitch) | Product campaign | Astro | Typed page sections, Feature tabs, Billing-period switch |
-| [Workbench](https://github.com/whizblog/workbench) | API reference | Astro | Endpoint contracts, Code-language tabs, Parameter & response views |
+| [Notebook](https://github.com/whizblog/notebook) | Reading room | Astro | Focus & text size, Saved reading list, In-place essay reader |
+| [Devlog](https://github.com/whizblog/devlog) | Source editor | Astro | File-browser navigation, Markdown/source switch, Full-text filtering |
+| [Workshop](https://github.com/whizblog/workshop) | Curriculum bench | Next.js | Time-budget planner, Prerequisite-aware next lesson, Device-local progress |
+| [Incident Room](https://github.com/whizblog/incident-room) | Investigation console | Next.js | Immediate playable scenario, Revisitable decision trail, Investigation scratchpad |
+| [Release Notes](https://github.com/whizblog/release-notes) | Version ledger | Astro | Version & channel filters, Search release content, Expand/collapse visible notes |
+| [Letters](https://github.com/whizblog/letters) | Correspondence reader | Astro | Archive & in-place reading, Keyboard letter navigation, Print letter |
+| [Folio](https://github.com/whizblog/folio) | Contact sheet | Astro | Contact sheet / index views, Discipline filters, Visual case studies |
+| [Supper Club](https://github.com/whizblog/supper-club) | Menu and bill planner | Astro | Combined dietary filters, Table bill calculator, Per-guest split |
+| [Fieldguide](https://github.com/whizblog/fieldguide) | Observation atlas | Astro | Observed-place checklist, Persistent field notes, Export observations |
+| [Gather](https://github.com/whizblog/gather) | Personal agenda | Astro | Personal agenda, Time-conflict detection, Calendar export |
+| [Switchboard](https://github.com/whizblog/switchboard) | Directory browser | Astro | Saved lists & JSON export, Collection rail, Compact directory view |
+| [Decision Desk](https://github.com/whizblog/decision-desk) | Decision spreadsheet | Astro | Budget-aware ranking, Criterion presets, Save/restore comparison |
+| [Roadmap](https://github.com/whizblog/roadmap) | Product planning board | Astro | Board / list views, Feature search & themes, Personal watch list |
+| [Lexicon](https://github.com/whizblog/lexicon) | Dictionary and study deck | Astro | Alphabetical reference, Recall-card study mode, Random term / reveal |
+| [Mise](https://github.com/whizblog/mise) | Kitchen station | Astro | Serving-size scaling, Persistent cooking steps, Ingredient list & timer |
+| [Bookshelf](https://github.com/whizblog/bookshelf) | Reading journal | Astro | Selectable book spines, Persistent page logs, Reading progress totals |
+| [Almanac](https://github.com/whizblog/almanac) | Calendar workspace | Astro | Month / agenda views, Day selection, Calendar export |
+| [Soundroom](https://github.com/whizblog/soundroom) | Listening console | Astro | Playable original audio, Previous / next transport, Continuous collection playback |
+| [Waypoint](https://github.com/whizblog/waypoint) | Map and field itinerary | Astro | Map-first route, Visited-stop tracking, Printable itinerary |
+| [Deck](https://github.com/whizblog/deck) | Slide stage | Astro | Keyboard & overview, Timed auto advance, Print slide deck |
+| [Tally](https://github.com/whizblog/tally) | Impact dashboard | Astro | Year-over-year comparison, Monthly / cumulative chart, CSV export |
+| [Helpdesk](https://github.com/whizblog/helpdesk) | Support workspace | Astro | Guided diagnosis, Shareable search URLs, Solved-article markers |
+| [Pitch](https://github.com/whizblog/pitch) | Plan configurator | Astro | Seat & billing calculator, Annual savings comparison, Downloadable estimate |
+| [Workbench](https://github.com/whizblog/workbench) | API documentation lab | Astro | Interactive request builder, Generated code languages, Local response preview |
 
 All 24 samples support light and dark modes with independent, saved preferences.
 
