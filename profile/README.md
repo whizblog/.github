@@ -2,27 +2,40 @@
 
 **Write in Whiz. Build whatever comes next.**
 
-[Explore the live starter gallery](https://whizblog.github.io/)
+[Explore all 24 live samples](https://whizblog.github.io/)
 
-Open-source starters and practical examples for using [whiz.pub](https://whiz.pub) as a headless content backend. Write in the browser, publish from the CLI, integrate through REST, or work with an AI agent over MCP.
+Open-source starters for using [whiz.pub](https://whiz.pub) as a headless content backend. Write Markdown and structured metadata in Whiz; choose how your frontend brings them to life.
 
-| Starter | Build something | Stack | Learn the integration |
+| Starter | Build something | Stack | Content & interaction |
 | --- | --- | --- | --- |
-| [Notebook](https://github.com/whizblog/notebook) | A quiet, independent blog | Astro | Build-time reads, tags, archive, RSS, sitemap |
-| [Devlog](https://github.com/whizblog/devlog) | An engineering publication | Astro | Code articles, metadata, ordered series |
-| [Workshop](https://github.com/whizblog/workshop) | A guided codelab | Next.js | Courses, prerequisites, local progress |
-| [Incident Room](https://github.com/whizblog/incident-room) | A branching learning scenario | Next.js | Markdown scenes, metadata relationships, decision paths |
+| [Notebook](https://github.com/whizblog/notebook) | Editorial journal | Astro | Build-time API reads, Tags & archives, RSS & sitemap |
+| [Devlog](https://github.com/whizblog/devlog) | Technical publication | Astro | Series metadata, Code articles, Ordered navigation |
+| [Workshop](https://github.com/whizblog/workshop) | Learning workspace | Next.js | Course & lesson models, Prerequisites, Local progress |
+| [Incident Room](https://github.com/whizblog/incident-room) | Incident console | Next.js | Metadata relationships, Branching choices, Decision history |
+| [Release Notes](https://github.com/whizblog/release-notes) | Product timeline | Astro | Release metadata, Typed change filters, Expandable notes |
+| [Letters](https://github.com/whizblog/letters) | Postal correspondence | Astro | Issue-based archive, Letterbox navigation, Stationery reader |
+| [Folio](https://github.com/whizblog/folio) | Graphic studio | Astro | Project metadata, Discipline filters, Visual case studies |
+| [Supper Club](https://github.com/whizblog/supper-club) | Neighborhood bistro | Astro | Menu categories, Prices & dietary fields, Dish detail pages |
+| [Fieldguide](https://github.com/whizblog/fieldguide) | Illustrated field guide | Astro | Searchable collection, Related entries, Illustrated reference |
+| [Gather](https://github.com/whizblog/gather) | Festival poster | Astro | Timed sessions, Track filters, Speaker pages |
+| [Switchboard](https://github.com/whizblog/switchboard) | Link directory | Astro | Curated destinations, Browser-local saved list, Collection filters |
+| [Decision Desk](https://github.com/whizblog/decision-desk) | Decision matrix | Astro | Weighted criteria, Transparent ranking, Comparison matrix |
+| [Roadmap](https://github.com/whizblog/roadmap) | Planning board | Astro | Status-driven columns, Feature dialogs, Theme filters |
+| [Lexicon](https://github.com/whizblog/lexicon) | Typographic dictionary | Astro | Alphabetical index, Expandable definitions, Related terms |
+| [Mise](https://github.com/whizblog/mise) | Recipe binder | Astro | Structured ingredients, Serving-size scaling, Cooking view |
+| [Bookshelf](https://github.com/whizblog/bookshelf) | Reading shelf | Astro | Selectable book spines, Reading-status filters, Review reader |
+| [Almanac](https://github.com/whizblog/almanac) | Calendar planner | Astro | Month-grid calendar, Date-only event model, Day selection |
+| [Soundroom](https://github.com/whizblog/soundroom) | Audio listening desk | Astro | Original playable audio, Track selection, Markdown liner notes |
+| [Waypoint](https://github.com/whizblog/waypoint) | Route map | Astro | Schematic route map, Linked stop selection, Cumulative walk totals |
+| [Deck](https://github.com/whizblog/deck) | Presentation stage | Astro | Typed slide layouts, Keyboard navigation, Speaker notes |
+| [Tally](https://github.com/whizblog/tally) | Impact report | Astro | Period selector, Accessible SVG charts, Structured metrics |
+| [Helpdesk](https://github.com/whizblog/helpdesk) | Support center | Astro | Guided issue finder, Searchable articles, Related reading |
+| [Pitch](https://github.com/whizblog/pitch) | Product campaign | Astro | Typed page sections, Feature tabs, Billing-period switch |
+| [Workbench](https://github.com/whizblog/workbench) | API reference | Astro | Endpoint contracts, Code-language tabs, Parameter & response views |
 
-| [Release Notes](https://github.com/whizblog/release-notes) | A product changelog | Astro | Versions, channels, typed changes, expandable notes |
-| [Letters](https://github.com/whizblog/letters) | A correspondence archive | Astro | Issue order, letterbox navigation, letter rendering |
-| [Folio](https://github.com/whizblog/folio) | A graphic portfolio | Astro | Project metadata, discipline filters, case studies |
-| [Supper Club](https://github.com/whizblog/supper-club) | A restaurant website | Astro | Menu categories, prices, combined dietary filters |
-| [Fieldguide](https://github.com/whizblog/fieldguide) | An illustrated reference guide | Astro | Local search, category filters, related entries |
-| [Gather](https://github.com/whizblog/gather) | An event and program | Astro | Timed sessions, parallel tracks, speaker pages |
+All 24 samples support light and dark modes with independent, saved preferences.
 
-All ten starters support light and dark modes with independent, saved preferences.
-
-Every starter runs with original fixture content before you connect an account. Each has its own source, MIT licence, content model, seed command, and CI checks. Use **Use this template** in a repository to make it yours. Live fixture demos are available in the gallery, with links to the source and reusable GitHub templates.
+Every sample runs with original fixture content before you connect an account. Each has its own MIT licence, content model, seed command, documentation, CI checks, and live demo. Use **Use this template** in a repository to make it yours.
 
 ## How Whiz fits
 
